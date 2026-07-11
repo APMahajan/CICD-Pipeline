@@ -186,50 +186,6 @@ Pipeline stages include:
 
 ---
 
-# 📸 Screenshots
-
-## Docker Containers Running
-
-> Add Screenshot Here
-
-```
-images/docker-running.png
-```<img width="950" height="972" alt="Screenshot 2026-07-11 122159" src="https://github.com/user-attachments/assets/9677c03b-76d7-4a53-8de8-5f429dbd6b01" />
-<img width="1888" height="1079" alt="Screenshot 2026-07-11 123216" src="https://github.com/user-attachments/assets/8417826e-ba0e-47c7-88d2-4036872ac4cb" />
-
-
----
-
-## Application Health Check
-
-> Add Screenshot Here
-
-```
-images/health-endpoint.png
-```
-
----
-
-## Jenkins Dashboard
-
-> Add Screenshot Here
-
-```
-images/jenkins-dashboard.png
-```
-
----
-
-## Successful Jenkins Build
-
-> Add Screenshot Here
-
-```
-images/jenkins-success.png
-```
-
----
-
 ## GitHub Repository
 
 > Add Screenshot Here
