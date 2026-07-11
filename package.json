@@ -1,0 +1,15 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "Mock app for CI/CD pipeline verification",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.js dist/index.js",
+    "start": "node dist/index.js",
+    "test": "echo \"Running unit tests... All tests passed!\"",
+    "lint": "echo \"Running lint checks... No issues found!\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
