@@ -232,8 +232,8 @@ Through this project I learned:
 GitHub:
 https://github.com/APMahajan
 
-LinkedIn:
-(Add your LinkedIn URL)
+Demo:
+
 
 ---
 
